@@ -1,0 +1,871 @@
+username,video_id,field,model,value
+cookingwithdua4,7.529525254364909e+18,text_analysis_hook_type,flash-lite,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_hook_type,flash,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_hook_type,pro,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_size,flash-lite,small
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_size,flash,medium
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_size,pro,medium
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_amount,flash-lite,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_amount,flash,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_amount,pro,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_caption_strategy,flash-lite,minimal
+cookingwithdua4,7.529525254364909e+18,text_analysis_caption_strategy,flash,minimal
+cookingwithdua4,7.529525254364909e+18,text_analysis_caption_strategy,pro,minimal
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_positioning,flash-lite,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_positioning,flash,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_positioning,pro,none
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_color_contrast,flash-lite,low
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_color_contrast,flash,high
+cookingwithdua4,7.529525254364909e+18,text_analysis_text_color_contrast,pro,low
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_tone,flash-lite,conversational
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_tone,flash,calm
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_tone,pro,energetic
+cookingwithdua4,7.529525254364909e+18,audio_analysis_transcript,flash-lite,
+cookingwithdua4,7.529525254364909e+18,audio_analysis_transcript,flash,
+cookingwithdua4,7.529525254364909e+18,audio_analysis_transcript,pro,
+cookingwithdua4,7.529525254364909e+18,audio_analysis_pause_usage,flash-lite,minimal
+cookingwithdua4,7.529525254364909e+18,audio_analysis_pause_usage,flash,none
+cookingwithdua4,7.529525254364909e+18,audio_analysis_pause_usage,pro,none
+cookingwithdua4,7.529525254364909e+18,audio_analysis_speech_pacing,flash-lite,no_speech
+cookingwithdua4,7.529525254364909e+18,audio_analysis_speech_pacing,flash,no_speech
+cookingwithdua4,7.529525254364909e+18,audio_analysis_speech_pacing,pro,no_speech
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_loudness,flash-lite,medium
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_loudness,flash,medium
+cookingwithdua4,7.529525254364909e+18,audio_analysis_audio_loudness,pro,medium
+cookingwithdua4,7.529525254364909e+18,audio_analysis_music_presence,flash-lite,no_music
+cookingwithdua4,7.529525254364909e+18,audio_analysis_music_presence,flash,original_music
+cookingwithdua4,7.529525254364909e+18,audio_analysis_music_presence,pro,original_music
+cookingwithdua4,7.529525254364909e+18,visual_analysis_color_scheme,flash-lite,warm
+cookingwithdua4,7.529525254364909e+18,visual_analysis_color_scheme,flash,warm
+cookingwithdua4,7.529525254364909e+18,visual_analysis_color_scheme,pro,warm
+cookingwithdua4,7.529525254364909e+18,visual_analysis_face_presence,flash-lite,no_face
+cookingwithdua4,7.529525254364909e+18,visual_analysis_face_presence,flash,no_face
+cookingwithdua4,7.529525254364909e+18,visual_analysis_face_presence,pro,no_face
+cookingwithdua4,7.529525254364909e+18,visual_analysis_visual_pacing,flash-lite,varied
+cookingwithdua4,7.529525254364909e+18,visual_analysis_visual_pacing,flash,fast
+cookingwithdua4,7.529525254364909e+18,visual_analysis_visual_pacing,pro,fast
+cookingwithdua4,7.529525254364909e+18,visual_analysis_background_type,flash-lite,plain
+cookingwithdua4,7.529525254364909e+18,visual_analysis_background_type,flash,room
+cookingwithdua4,7.529525254364909e+18,visual_analysis_background_type,pro,room
+cookingwithdua4,7.529525254364909e+18,visual_analysis_camera_movement,flash-lite,static
+cookingwithdua4,7.529525254364909e+18,visual_analysis_camera_movement,flash,quick_cuts
+cookingwithdua4,7.529525254364909e+18,visual_analysis_camera_movement,pro,quick_cuts
+cookingwithdua4,7.529525254364909e+18,visual_analysis_lighting_quality,flash-lite,natural
+cookingwithdua4,7.529525254364909e+18,visual_analysis_lighting_quality,flash,bright
+cookingwithdua4,7.529525254364909e+18,visual_analysis_lighting_quality,pro,bright
+cookingwithdua4,7.529525254364909e+18,visual_analysis_duration_category,flash-lite,short
+cookingwithdua4,7.529525254364909e+18,visual_analysis_duration_category,flash,short
+cookingwithdua4,7.529525254364909e+18,visual_analysis_duration_category,pro,short
+cookingwithdua4,7.529525254364909e+18,pattern_insights_risk_factors,flash-lite,"no clear call to action, lack of personality"
+cookingwithdua4,7.529525254364909e+18,pattern_insights_risk_factors,flash,no narration
+cookingwithdua4,7.529525254364909e+18,pattern_insights_risk_factors,pro,Niche recipe may have limited audience
+cookingwithdua4,7.529525254364909e+18,pattern_insights_winning_elements,flash-lite,"clear demonstration of cooking steps, appealing visuals of the food"
+cookingwithdua4,7.529525254364909e+18,pattern_insights_winning_elements,flash,"visual appeal of food, clear recipe steps"
+cookingwithdua4,7.529525254364909e+18,pattern_insights_winning_elements,pro,"Fast-paced editing, Showing the final product as a hook, Satisfying cooking process, Appealing food visuals"
+cookingwithdua4,7.529525254364909e+18,pattern_insights_replication_difficulty,flash-lite,easy
+cookingwithdua4,7.529525254364909e+18,pattern_insights_replication_difficulty,flash,medium
+cookingwithdua4,7.529525254364909e+18,pattern_insights_replication_difficulty,pro,medium
+cookingwithdua4,7.529525254364909e+18,content_structure_ending,flash-lite,summary
+cookingwithdua4,7.529525254364909e+18,content_structure_ending,flash,summary
+cookingwithdua4,7.529525254364909e+18,content_structure_ending,pro,abrupt
+cookingwithdua4,7.529525254364909e+18,content_structure_middle_content,flash-lite,tutorial
+cookingwithdua4,7.529525254364909e+18,content_structure_middle_content,flash,tutorial
+cookingwithdua4,7.529525254364909e+18,content_structure_middle_content,pro,tutorial
+cookingwithdua4,7.529525254364909e+18,content_structure_narrative_flow,flash-lite,linear
+cookingwithdua4,7.529525254364909e+18,content_structure_narrative_flow,flash,linear
+cookingwithdua4,7.529525254364909e+18,content_structure_narrative_flow,pro,circular
+cookingwithdua4,7.529525254364909e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+cookingwithdua4,7.529525254364909e+18,content_structure_opening_seconds,flash,immediate_hook
+cookingwithdua4,7.529525254364909e+18,content_structure_opening_seconds,pro,immediate_hook
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_performance_tier,flash-lite,medium
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_performance_tier,flash,medium
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_performance_tier,pro,medium
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_comment_sentiment,flash-lite,neutral
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_comment_sentiment,flash,neutral
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_comment_sentiment,pro,positive
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_shareability_factors,flash-lite,"recipe, cooking, food"
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_shareability_factors,flash,
+cookingwithdua4,7.529525254364909e+18,engagement_pattern_shareability_factors,pro,"Useful (recipe), Visually appealing (food), Cultural relevance"
+cookingwithdua4,7.535093382511726e+18,text_analysis_hook_type,flash-lite,statement
+cookingwithdua4,7.535093382511726e+18,text_analysis_hook_type,flash,statement
+cookingwithdua4,7.535093382511726e+18,text_analysis_hook_type,pro,trend
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_size,flash-lite,medium
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_size,flash,medium
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_size,pro,medium
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_amount,flash-lite,minimal
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_amount,flash,heavy
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_amount,pro,minimal
+cookingwithdua4,7.535093382511726e+18,text_analysis_caption_strategy,flash-lite,storytelling
+cookingwithdua4,7.535093382511726e+18,text_analysis_caption_strategy,flash,hook_only
+cookingwithdua4,7.535093382511726e+18,text_analysis_caption_strategy,pro,hook_only
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_positioning,flash-lite,top
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_positioning,flash,top
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_positioning,pro,top
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_color_contrast,flash-lite,high
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_color_contrast,flash,high
+cookingwithdua4,7.535093382511726e+18,text_analysis_text_color_contrast,pro,high
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_tone,flash-lite,conversational
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_tone,flash,energetic
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_tone,pro,calm
+cookingwithdua4,7.535093382511726e+18,audio_analysis_transcript,flash-lite,"I love easy recipes, this looks amazing."
+cookingwithdua4,7.535093382511726e+18,audio_analysis_transcript,flash,
+cookingwithdua4,7.535093382511726e+18,audio_analysis_transcript,pro,
+cookingwithdua4,7.535093382511726e+18,audio_analysis_pause_usage,flash-lite,minimal
+cookingwithdua4,7.535093382511726e+18,audio_analysis_pause_usage,flash,none
+cookingwithdua4,7.535093382511726e+18,audio_analysis_pause_usage,pro,none
+cookingwithdua4,7.535093382511726e+18,audio_analysis_speech_pacing,flash-lite,no_speech
+cookingwithdua4,7.535093382511726e+18,audio_analysis_speech_pacing,flash,no_speech
+cookingwithdua4,7.535093382511726e+18,audio_analysis_speech_pacing,pro,no_speech
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_loudness,flash-lite,quiet
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_loudness,flash,medium
+cookingwithdua4,7.535093382511726e+18,audio_analysis_audio_loudness,pro,medium
+cookingwithdua4,7.535093382511726e+18,audio_analysis_music_presence,flash-lite,no_music
+cookingwithdua4,7.535093382511726e+18,audio_analysis_music_presence,flash,original_music
+cookingwithdua4,7.535093382511726e+18,audio_analysis_music_presence,pro,original_music
+cookingwithdua4,7.535093382511726e+18,visual_analysis_color_scheme,flash-lite,neutral
+cookingwithdua4,7.535093382511726e+18,visual_analysis_color_scheme,flash,neutral
+cookingwithdua4,7.535093382511726e+18,visual_analysis_color_scheme,pro,neutral
+cookingwithdua4,7.535093382511726e+18,visual_analysis_face_presence,flash-lite,no_face
+cookingwithdua4,7.535093382511726e+18,visual_analysis_face_presence,flash,no_face
+cookingwithdua4,7.535093382511726e+18,visual_analysis_face_presence,pro,no_face
+cookingwithdua4,7.535093382511726e+18,visual_analysis_visual_pacing,flash-lite,medium
+cookingwithdua4,7.535093382511726e+18,visual_analysis_visual_pacing,flash,fast
+cookingwithdua4,7.535093382511726e+18,visual_analysis_visual_pacing,pro,fast
+cookingwithdua4,7.535093382511726e+18,visual_analysis_background_type,flash-lite,plain
+cookingwithdua4,7.535093382511726e+18,visual_analysis_background_type,flash,room
+cookingwithdua4,7.535093382511726e+18,visual_analysis_background_type,pro,room
+cookingwithdua4,7.535093382511726e+18,visual_analysis_camera_movement,flash-lite,static
+cookingwithdua4,7.535093382511726e+18,visual_analysis_camera_movement,flash,static
+cookingwithdua4,7.535093382511726e+18,visual_analysis_camera_movement,pro,quick_cuts
+cookingwithdua4,7.535093382511726e+18,visual_analysis_lighting_quality,flash-lite,natural
+cookingwithdua4,7.535093382511726e+18,visual_analysis_lighting_quality,flash,bright
+cookingwithdua4,7.535093382511726e+18,visual_analysis_lighting_quality,pro,bright
+cookingwithdua4,7.535093382511726e+18,visual_analysis_duration_category,flash-lite,short
+cookingwithdua4,7.535093382511726e+18,visual_analysis_duration_category,flash,short
+cookingwithdua4,7.535093382511726e+18,visual_analysis_duration_category,pro,short
+cookingwithdua4,7.535093382511726e+18,pattern_insights_risk_factors,flash-lite,lack of detailed instructions
+cookingwithdua4,7.535093382511726e+18,pattern_insights_risk_factors,flash,"no narration, short duration, no clear call to action"
+cookingwithdua4,7.535093382511726e+18,pattern_insights_risk_factors,pro,Lack of detailed instructions
+cookingwithdua4,7.535093382511726e+18,pattern_insights_winning_elements,flash-lite,"clear visual steps, simple ingredients, appealing final product"
+cookingwithdua4,7.535093382511726e+18,pattern_insights_winning_elements,flash,"immediate hook with end product, clear visual steps, fast pacing, social proof overlay"
+cookingwithdua4,7.535093382511726e+18,pattern_insights_winning_elements,pro,"Fast-paced tutorial, ASMR sounds of cooking, Replying to comment format"
+cookingwithdua4,7.535093382511726e+18,pattern_insights_replication_difficulty,flash-lite,easy
+cookingwithdua4,7.535093382511726e+18,pattern_insights_replication_difficulty,flash,easy
+cookingwithdua4,7.535093382511726e+18,pattern_insights_replication_difficulty,pro,easy
+cookingwithdua4,7.535093382511726e+18,content_structure_ending,flash-lite,summary
+cookingwithdua4,7.535093382511726e+18,content_structure_ending,flash,summary
+cookingwithdua4,7.535093382511726e+18,content_structure_ending,pro,summary
+cookingwithdua4,7.535093382511726e+18,content_structure_middle_content,flash-lite,tutorial
+cookingwithdua4,7.535093382511726e+18,content_structure_middle_content,flash,tutorial
+cookingwithdua4,7.535093382511726e+18,content_structure_middle_content,pro,tutorial
+cookingwithdua4,7.535093382511726e+18,content_structure_narrative_flow,flash-lite,linear
+cookingwithdua4,7.535093382511726e+18,content_structure_narrative_flow,flash,linear
+cookingwithdua4,7.535093382511726e+18,content_structure_narrative_flow,pro,circular
+cookingwithdua4,7.535093382511726e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+cookingwithdua4,7.535093382511726e+18,content_structure_opening_seconds,flash,immediate_hook
+cookingwithdua4,7.535093382511726e+18,content_structure_opening_seconds,pro,immediate_hook
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_performance_tier,flash-lite,medium
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_performance_tier,flash,medium
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_performance_tier,pro,medium
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_comment_sentiment,flash-lite,positive
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_comment_sentiment,flash,positive
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_comment_sentiment,pro,positive
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_shareability_factors,flash-lite,"easy recipe, appetizing food visuals"
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_shareability_factors,flash,"easy recipe, visually appealing food, quick preparation"
+cookingwithdua4,7.535093382511726e+18,engagement_pattern_shareability_factors,pro,"Easy recipe, Satisfying cooking process, Visually appealing food"
+cookingwithdua4,7.534017065418624e+18,text_analysis_hook_type,flash-lite,statement
+cookingwithdua4,7.534017065418624e+18,text_analysis_hook_type,flash,statement
+cookingwithdua4,7.534017065418624e+18,text_analysis_hook_type,pro,statement
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_size,flash-lite,large
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_size,flash,large
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_size,pro,large
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_amount,flash-lite,minimal
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_amount,flash,minimal
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_amount,pro,minimal
+cookingwithdua4,7.534017065418624e+18,text_analysis_caption_strategy,flash-lite,hook_only
+cookingwithdua4,7.534017065418624e+18,text_analysis_caption_strategy,flash,hook_only
+cookingwithdua4,7.534017065418624e+18,text_analysis_caption_strategy,pro,minimal
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_positioning,flash-lite,bottom
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_positioning,flash,bottom
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_positioning,pro,bottom
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_color_contrast,flash-lite,high
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_color_contrast,flash,high
+cookingwithdua4,7.534017065418624e+18,text_analysis_text_color_contrast,pro,high
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_tone,flash-lite,energetic
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_tone,flash,calm
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_tone,pro,calm
+cookingwithdua4,7.534017065418624e+18,audio_analysis_transcript,flash-lite,butterfly chicken
+cookingwithdua4,7.534017065418624e+18,audio_analysis_transcript,flash,
+cookingwithdua4,7.534017065418624e+18,audio_analysis_transcript,pro,Butterfly chicken
+cookingwithdua4,7.534017065418624e+18,audio_analysis_pause_usage,flash-lite,minimal
+cookingwithdua4,7.534017065418624e+18,audio_analysis_pause_usage,flash,none
+cookingwithdua4,7.534017065418624e+18,audio_analysis_pause_usage,pro,none
+cookingwithdua4,7.534017065418624e+18,audio_analysis_speech_pacing,flash-lite,no_speech
+cookingwithdua4,7.534017065418624e+18,audio_analysis_speech_pacing,flash,no_speech
+cookingwithdua4,7.534017065418624e+18,audio_analysis_speech_pacing,pro,no_speech
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_loudness,flash-lite,medium
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_loudness,flash,medium
+cookingwithdua4,7.534017065418624e+18,audio_analysis_audio_loudness,pro,quiet
+cookingwithdua4,7.534017065418624e+18,audio_analysis_music_presence,flash-lite,original_music
+cookingwithdua4,7.534017065418624e+18,audio_analysis_music_presence,flash,original_music
+cookingwithdua4,7.534017065418624e+18,audio_analysis_music_presence,pro,original_music
+cookingwithdua4,7.534017065418624e+18,visual_analysis_color_scheme,flash-lite,neutral
+cookingwithdua4,7.534017065418624e+18,visual_analysis_color_scheme,flash,neutral
+cookingwithdua4,7.534017065418624e+18,visual_analysis_color_scheme,pro,warm
+cookingwithdua4,7.534017065418624e+18,visual_analysis_face_presence,flash-lite,no_face
+cookingwithdua4,7.534017065418624e+18,visual_analysis_face_presence,flash,no_face
+cookingwithdua4,7.534017065418624e+18,visual_analysis_face_presence,pro,no_face
+cookingwithdua4,7.534017065418624e+18,visual_analysis_visual_pacing,flash-lite,varied
+cookingwithdua4,7.534017065418624e+18,visual_analysis_visual_pacing,flash,medium
+cookingwithdua4,7.534017065418624e+18,visual_analysis_visual_pacing,pro,slow
+cookingwithdua4,7.534017065418624e+18,visual_analysis_background_type,flash-lite,room
+cookingwithdua4,7.534017065418624e+18,visual_analysis_background_type,flash,room
+cookingwithdua4,7.534017065418624e+18,visual_analysis_background_type,pro,room
+cookingwithdua4,7.534017065418624e+18,visual_analysis_camera_movement,flash-lite,static
+cookingwithdua4,7.534017065418624e+18,visual_analysis_camera_movement,flash,static
+cookingwithdua4,7.534017065418624e+18,visual_analysis_camera_movement,pro,static
+cookingwithdua4,7.534017065418624e+18,visual_analysis_lighting_quality,flash-lite,natural
+cookingwithdua4,7.534017065418624e+18,visual_analysis_lighting_quality,flash,bright
+cookingwithdua4,7.534017065418624e+18,visual_analysis_lighting_quality,pro,bright
+cookingwithdua4,7.534017065418624e+18,visual_analysis_duration_category,flash-lite,short
+cookingwithdua4,7.534017065418624e+18,visual_analysis_duration_category,flash,medium
+cookingwithdua4,7.534017065418624e+18,visual_analysis_duration_category,pro,medium
+cookingwithdua4,7.534017065418624e+18,pattern_insights_risk_factors,flash-lite,"potential for overcooking, inconsistent frying results"
+cookingwithdua4,7.534017065418624e+18,pattern_insights_risk_factors,flash,
+cookingwithdua4,7.534017065418624e+18,pattern_insights_risk_factors,pro,Requires deep frying
+cookingwithdua4,7.534017065418624e+18,pattern_insights_winning_elements,flash-lite,"unique presentation of chicken, crispy potato wrappers, satisfying frying sounds"
+cookingwithdua4,7.534017065418624e+18,pattern_insights_winning_elements,flash,"clear_instructions, appetizing_visuals, satisfying_cooking_process"
+cookingwithdua4,7.534017065418624e+18,pattern_insights_winning_elements,pro,"Unique food presentation, Satisfying cooking process, Simple tutorial format, Calm background music"
+cookingwithdua4,7.534017065418624e+18,pattern_insights_replication_difficulty,flash-lite,easy
+cookingwithdua4,7.534017065418624e+18,pattern_insights_replication_difficulty,flash,medium
+cookingwithdua4,7.534017065418624e+18,pattern_insights_replication_difficulty,pro,medium
+cookingwithdua4,7.534017065418624e+18,content_structure_ending,flash-lite,summary
+cookingwithdua4,7.534017065418624e+18,content_structure_ending,flash,summary
+cookingwithdua4,7.534017065418624e+18,content_structure_ending,pro,abrupt
+cookingwithdua4,7.534017065418624e+18,content_structure_middle_content,flash-lite,tutorial
+cookingwithdua4,7.534017065418624e+18,content_structure_middle_content,flash,tutorial
+cookingwithdua4,7.534017065418624e+18,content_structure_middle_content,pro,tutorial
+cookingwithdua4,7.534017065418624e+18,content_structure_narrative_flow,flash-lite,linear
+cookingwithdua4,7.534017065418624e+18,content_structure_narrative_flow,flash,linear
+cookingwithdua4,7.534017065418624e+18,content_structure_narrative_flow,pro,linear
+cookingwithdua4,7.534017065418624e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+cookingwithdua4,7.534017065418624e+18,content_structure_opening_seconds,flash,immediate_hook
+cookingwithdua4,7.534017065418624e+18,content_structure_opening_seconds,pro,immediate_hook
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_performance_tier,flash-lite,high
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_performance_tier,flash,low
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_performance_tier,pro,high
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_comment_sentiment,flash-lite,neutral
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_comment_sentiment,flash,neutral
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_comment_sentiment,pro,positive
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_shareability_factors,flash-lite,"visually appealing presentation, clear instructions, simple recipe"
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_shareability_factors,flash,
+cookingwithdua4,7.534017065418624e+18,engagement_pattern_shareability_factors,pro,"Unique recipe idea, Visually appealing food, ASMR cooking sounds"
+cookingwithdua4,7.532471783459507e+18,text_analysis_hook_type,flash-lite,statement
+cookingwithdua4,7.532471783459507e+18,text_analysis_hook_type,flash,none
+cookingwithdua4,7.532471783459507e+18,text_analysis_hook_type,pro,statement
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_size,flash-lite,small
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_size,flash,medium
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_size,pro,medium
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_amount,flash-lite,moderate
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_amount,flash,minimal
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_amount,pro,minimal
+cookingwithdua4,7.532471783459507e+18,text_analysis_caption_strategy,flash-lite,minimal
+cookingwithdua4,7.532471783459507e+18,text_analysis_caption_strategy,flash,storytelling
+cookingwithdua4,7.532471783459507e+18,text_analysis_caption_strategy,pro,minimal
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_positioning,flash-lite,bottom
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_positioning,flash,bottom
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_positioning,pro,bottom
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_color_contrast,flash-lite,medium
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_color_contrast,flash,high
+cookingwithdua4,7.532471783459507e+18,text_analysis_text_color_contrast,pro,high
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_tone,flash-lite,conversational
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_tone,flash,conversational
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_tone,pro,calm
+cookingwithdua4,7.532471783459507e+18,audio_analysis_transcript,flash-lite,"Let's make this delicious comforting dish, full of rich coconut flavor and tender zucchini. Bake until soft and tender. In a pan, combine coconut milk, tomato paste, garlic, simmer until the flavors meld into a rich, creamy sauce. Add zucchini, salt, chili flakes, and chopped parsley to the sauce. Stir well and let it simmer for a few minutes to bring all the flavors together. And just like that, you've got a delicious comforting dinner ready to serve."
+cookingwithdua4,7.532471783459507e+18,audio_analysis_transcript,flash,"Let's make this delicious, comforting dish, full of rich coconut flavor and tender zucchini. Perfect over rice for a simple, satisfying dinner. Start by cutting zucchini into small cubes, then marinate with salt, paprika, and olive oil. Bake until soft and tender. In a pan, combine coconut milk, tomato paste, garlic. Simmer until the flavor is melt into a rich, creamy sauce. Add zucchini, salt, chili flakes, and chopped parsley to the sauce. Stir well and let it simmer for a few minutes to bring all the flavors together. And just like that, you've got a delicious, comforting dinner ready to serve."
+cookingwithdua4,7.532471783459507e+18,audio_analysis_transcript,pro,"Let's make this delicious comforting dish full of rich coconut flavor and tender zucchini, perfect over rice for a simple, satisfying dinner. Start by cutting zucchini into small cubes, then marinate with salt, paprika, and olive oil. Bake until soft and tender. In a pan, combine coconut milk, tomato paste, garlic. Simmer until the flavors meld into a rich, creamy sauce. Add zucchini, salt, chili flakes, and chopped parsley to the sauce. Stir well and let it simmer for a few minutes to bring all the flavors together. And just like that, you've got a delicious, comforting dinner ready to serve."
+cookingwithdua4,7.532471783459507e+18,audio_analysis_pause_usage,flash-lite,minimal
+cookingwithdua4,7.532471783459507e+18,audio_analysis_pause_usage,flash,minimal
+cookingwithdua4,7.532471783459507e+18,audio_analysis_pause_usage,pro,strategic
+cookingwithdua4,7.532471783459507e+18,audio_analysis_speech_pacing,flash-lite,medium
+cookingwithdua4,7.532471783459507e+18,audio_analysis_speech_pacing,flash,medium
+cookingwithdua4,7.532471783459507e+18,audio_analysis_speech_pacing,pro,slow
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_loudness,flash-lite,medium
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_loudness,flash,medium
+cookingwithdua4,7.532471783459507e+18,audio_analysis_audio_loudness,pro,medium
+cookingwithdua4,7.532471783459507e+18,audio_analysis_music_presence,flash-lite,no_music
+cookingwithdua4,7.532471783459507e+18,audio_analysis_music_presence,flash,voiceover_only
+cookingwithdua4,7.532471783459507e+18,audio_analysis_music_presence,pro,voiceover_only
+cookingwithdua4,7.532471783459507e+18,visual_analysis_color_scheme,flash-lite,warm
+cookingwithdua4,7.532471783459507e+18,visual_analysis_color_scheme,flash,warm
+cookingwithdua4,7.532471783459507e+18,visual_analysis_color_scheme,pro,warm
+cookingwithdua4,7.532471783459507e+18,visual_analysis_face_presence,flash-lite,no_face
+cookingwithdua4,7.532471783459507e+18,visual_analysis_face_presence,flash,no_face
+cookingwithdua4,7.532471783459507e+18,visual_analysis_face_presence,pro,no_face
+cookingwithdua4,7.532471783459507e+18,visual_analysis_visual_pacing,flash-lite,medium
+cookingwithdua4,7.532471783459507e+18,visual_analysis_visual_pacing,flash,medium
+cookingwithdua4,7.532471783459507e+18,visual_analysis_visual_pacing,pro,fast
+cookingwithdua4,7.532471783459507e+18,visual_analysis_background_type,flash-lite,room
+cookingwithdua4,7.532471783459507e+18,visual_analysis_background_type,flash,room
+cookingwithdua4,7.532471783459507e+18,visual_analysis_background_type,pro,room
+cookingwithdua4,7.532471783459507e+18,visual_analysis_camera_movement,flash-lite,static
+cookingwithdua4,7.532471783459507e+18,visual_analysis_camera_movement,flash,handheld
+cookingwithdua4,7.532471783459507e+18,visual_analysis_camera_movement,pro,quick_cuts
+cookingwithdua4,7.532471783459507e+18,visual_analysis_lighting_quality,flash-lite,natural
+cookingwithdua4,7.532471783459507e+18,visual_analysis_lighting_quality,flash,bright
+cookingwithdua4,7.532471783459507e+18,visual_analysis_lighting_quality,pro,bright
+cookingwithdua4,7.532471783459507e+18,visual_analysis_duration_category,flash-lite,short
+cookingwithdua4,7.532471783459507e+18,visual_analysis_duration_category,flash,medium
+cookingwithdua4,7.532471783459507e+18,visual_analysis_duration_category,pro,medium
+cookingwithdua4,7.532471783459507e+18,pattern_insights_risk_factors,flash-lite,no specific call to action
+cookingwithdua4,7.532471783459507e+18,pattern_insights_risk_factors,flash,no_unique_selling_proposition
+cookingwithdua4,7.532471783459507e+18,pattern_insights_risk_factors,pro,low_excitement_for_some_audiences
+cookingwithdua4,7.532471783459507e+18,pattern_insights_winning_elements,flash-lite,"clear instructions, appetizing visuals, simple ingredients"
+cookingwithdua4,7.532471783459507e+18,pattern_insights_winning_elements,flash,"clear_instructions, appetizing_visuals, comforting_food"
+cookingwithdua4,7.532471783459507e+18,pattern_insights_winning_elements,pro,"soothing_voiceover, simple_and_accessible_recipe, appetizing_close_up_shots"
+cookingwithdua4,7.532471783459507e+18,pattern_insights_replication_difficulty,flash-lite,easy
+cookingwithdua4,7.532471783459507e+18,pattern_insights_replication_difficulty,flash,easy
+cookingwithdua4,7.532471783459507e+18,pattern_insights_replication_difficulty,pro,easy
+cookingwithdua4,7.532471783459507e+18,content_structure_ending,flash-lite,summary
+cookingwithdua4,7.532471783459507e+18,content_structure_ending,flash,summary
+cookingwithdua4,7.532471783459507e+18,content_structure_ending,pro,summary
+cookingwithdua4,7.532471783459507e+18,content_structure_middle_content,flash-lite,tutorial
+cookingwithdua4,7.532471783459507e+18,content_structure_middle_content,flash,tutorial
+cookingwithdua4,7.532471783459507e+18,content_structure_middle_content,pro,tutorial
+cookingwithdua4,7.532471783459507e+18,content_structure_narrative_flow,flash-lite,linear
+cookingwithdua4,7.532471783459507e+18,content_structure_narrative_flow,flash,linear
+cookingwithdua4,7.532471783459507e+18,content_structure_narrative_flow,pro,linear
+cookingwithdua4,7.532471783459507e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+cookingwithdua4,7.532471783459507e+18,content_structure_opening_seconds,flash,immediate_hook
+cookingwithdua4,7.532471783459507e+18,content_structure_opening_seconds,pro,immediate_hook
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_performance_tier,flash-lite,medium
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_performance_tier,flash,low
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_performance_tier,pro,medium
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_comment_sentiment,flash-lite,neutral
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_comment_sentiment,flash,neutral
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_comment_sentiment,pro,positive
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_shareability_factors,flash-lite,"easy recipe, comfort food, vegetarian"
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_shareability_factors,flash,"recipe, food, comfort_food, easy_to_follow_recipe"
+cookingwithdua4,7.532471783459507e+18,engagement_pattern_shareability_factors,pro,"easy_recipe, comfort_food, ASMR_qualities"
+cookingwithdua4,7.531760744384318e+18,text_analysis_hook_type,flash-lite,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_hook_type,flash,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_hook_type,pro,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_size,flash-lite,small
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_size,flash,medium
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_size,pro,medium
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_amount,flash-lite,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_amount,flash,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_amount,pro,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_caption_strategy,flash-lite,minimal
+cookingwithdua4,7.531760744384318e+18,text_analysis_caption_strategy,flash,minimal
+cookingwithdua4,7.531760744384318e+18,text_analysis_caption_strategy,pro,minimal
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_positioning,flash-lite,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_positioning,flash,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_positioning,pro,none
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_color_contrast,flash-lite,low
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_color_contrast,flash,medium
+cookingwithdua4,7.531760744384318e+18,text_analysis_text_color_contrast,pro,high
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_tone,flash-lite,calm
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_tone,flash,calm
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_tone,pro,calm
+cookingwithdua4,7.531760744384318e+18,audio_analysis_transcript,flash-lite,
+cookingwithdua4,7.531760744384318e+18,audio_analysis_transcript,flash,
+cookingwithdua4,7.531760744384318e+18,audio_analysis_transcript,pro,
+cookingwithdua4,7.531760744384318e+18,audio_analysis_pause_usage,flash-lite,minimal
+cookingwithdua4,7.531760744384318e+18,audio_analysis_pause_usage,flash,none
+cookingwithdua4,7.531760744384318e+18,audio_analysis_pause_usage,pro,none
+cookingwithdua4,7.531760744384318e+18,audio_analysis_speech_pacing,flash-lite,no_speech
+cookingwithdua4,7.531760744384318e+18,audio_analysis_speech_pacing,flash,no_speech
+cookingwithdua4,7.531760744384318e+18,audio_analysis_speech_pacing,pro,no_speech
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_loudness,flash-lite,quiet
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_loudness,flash,medium
+cookingwithdua4,7.531760744384318e+18,audio_analysis_audio_loudness,pro,medium
+cookingwithdua4,7.531760744384318e+18,audio_analysis_music_presence,flash-lite,no_music
+cookingwithdua4,7.531760744384318e+18,audio_analysis_music_presence,flash,original_music
+cookingwithdua4,7.531760744384318e+18,audio_analysis_music_presence,pro,original_music
+cookingwithdua4,7.531760744384318e+18,visual_analysis_color_scheme,flash-lite,neutral
+cookingwithdua4,7.531760744384318e+18,visual_analysis_color_scheme,flash,warm
+cookingwithdua4,7.531760744384318e+18,visual_analysis_color_scheme,pro,neutral
+cookingwithdua4,7.531760744384318e+18,visual_analysis_face_presence,flash-lite,no_face
+cookingwithdua4,7.531760744384318e+18,visual_analysis_face_presence,flash,no_face
+cookingwithdua4,7.531760744384318e+18,visual_analysis_face_presence,pro,no_face
+cookingwithdua4,7.531760744384318e+18,visual_analysis_visual_pacing,flash-lite,medium
+cookingwithdua4,7.531760744384318e+18,visual_analysis_visual_pacing,flash,fast
+cookingwithdua4,7.531760744384318e+18,visual_analysis_visual_pacing,pro,fast
+cookingwithdua4,7.531760744384318e+18,visual_analysis_background_type,flash-lite,room
+cookingwithdua4,7.531760744384318e+18,visual_analysis_background_type,flash,room
+cookingwithdua4,7.531760744384318e+18,visual_analysis_background_type,pro,room
+cookingwithdua4,7.531760744384318e+18,visual_analysis_camera_movement,flash-lite,static
+cookingwithdua4,7.531760744384318e+18,visual_analysis_camera_movement,flash,handheld
+cookingwithdua4,7.531760744384318e+18,visual_analysis_camera_movement,pro,quick_cuts
+cookingwithdua4,7.531760744384318e+18,visual_analysis_lighting_quality,flash-lite,natural
+cookingwithdua4,7.531760744384318e+18,visual_analysis_lighting_quality,flash,natural
+cookingwithdua4,7.531760744384318e+18,visual_analysis_lighting_quality,pro,bright
+cookingwithdua4,7.531760744384318e+18,visual_analysis_duration_category,flash-lite,short
+cookingwithdua4,7.531760744384318e+18,visual_analysis_duration_category,flash,short
+cookingwithdua4,7.531760744384318e+18,visual_analysis_duration_category,pro,short
+cookingwithdua4,7.531760744384318e+18,pattern_insights_risk_factors,flash-lite,"lack of personality, no clear call to action"
+cookingwithdua4,7.531760744384318e+18,pattern_insights_risk_factors,flash,
+cookingwithdua4,7.531760744384318e+18,pattern_insights_risk_factors,pro,No apparent risks
+cookingwithdua4,7.531760744384318e+18,pattern_insights_winning_elements,flash-lite,"clear demonstration, visually appealing food"
+cookingwithdua4,7.531760744384318e+18,pattern_insights_winning_elements,flash,"food content, clear steps, satisfying process"
+cookingwithdua4,7.531760744384318e+18,pattern_insights_winning_elements,pro,"Step-by-step recipe format, Visually appealing food, Satisfying cooking process, Calm, traditional background music"
+cookingwithdua4,7.531760744384318e+18,pattern_insights_replication_difficulty,flash-lite,easy
+cookingwithdua4,7.531760744384318e+18,pattern_insights_replication_difficulty,flash,medium
+cookingwithdua4,7.531760744384318e+18,pattern_insights_replication_difficulty,pro,medium
+cookingwithdua4,7.531760744384318e+18,content_structure_ending,flash-lite,summary
+cookingwithdua4,7.531760744384318e+18,content_structure_ending,flash,abrupt
+cookingwithdua4,7.531760744384318e+18,content_structure_ending,pro,abrupt
+cookingwithdua4,7.531760744384318e+18,content_structure_middle_content,flash-lite,tutorial
+cookingwithdua4,7.531760744384318e+18,content_structure_middle_content,flash,tutorial
+cookingwithdua4,7.531760744384318e+18,content_structure_middle_content,pro,tutorial
+cookingwithdua4,7.531760744384318e+18,content_structure_narrative_flow,flash-lite,linear
+cookingwithdua4,7.531760744384318e+18,content_structure_narrative_flow,flash,linear
+cookingwithdua4,7.531760744384318e+18,content_structure_narrative_flow,pro,linear
+cookingwithdua4,7.531760744384318e+18,content_structure_opening_seconds,flash-lite,context_setting
+cookingwithdua4,7.531760744384318e+18,content_structure_opening_seconds,flash,immediate_hook
+cookingwithdua4,7.531760744384318e+18,content_structure_opening_seconds,pro,immediate_hook
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_performance_tier,flash-lite,medium
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_performance_tier,flash,low
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_performance_tier,pro,medium
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_comment_sentiment,flash-lite,neutral
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_comment_sentiment,flash,neutral
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_comment_sentiment,pro,positive
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_shareability_factors,flash-lite,"step-by-step process, clear instructions, appealing visuals"
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_shareability_factors,flash,
+cookingwithdua4,7.531760744384318e+18,engagement_pattern_shareability_factors,pro,"Recipe/tutorial, Satisfying process, Cultural food"
+nick.digiovanni,7.526968665669979e+18,text_analysis_hook_type,pro,statement
+nick.digiovanni,7.526968665669979e+18,text_analysis_hook_type,flash,statement
+nick.digiovanni,7.526968665669979e+18,text_analysis_hook_type,flash-lite,statement
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_size,pro,large
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_size,flash,large
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_size,flash-lite,medium
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_amount,pro,heavy
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_amount,flash,moderate
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_amount,flash-lite,moderate
+nick.digiovanni,7.526968665669979e+18,text_analysis_caption_strategy,pro,storytelling
+nick.digiovanni,7.526968665669979e+18,text_analysis_caption_strategy,flash,storytelling
+nick.digiovanni,7.526968665669979e+18,text_analysis_caption_strategy,flash-lite,storytelling
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_positioning,pro,multiple
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_positioning,flash,bottom
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_positioning,flash-lite,bottom
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_color_contrast,pro,high
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_color_contrast,flash,high
+nick.digiovanni,7.526968665669979e+18,text_analysis_text_color_contrast,flash-lite,high
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_tone,pro,energetic
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_tone,flash,conversational
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_tone,flash-lite,energetic
+nick.digiovanni,7.526968665669979e+18,audio_analysis_transcript,pro,"Let's make Feastables Peanut Butter Cups from scratch. Chocolate comes in many different shapes and sizes, but the truth behind it isn't always so sweet. Today there are over 1.5 million kids in West Africa that are stuck working on cacao farms. But Feastables is changing that by doing three things that no other big chocolate companies are doing. First, 100% of the cocoa is Fairtrade certified, meaning that every single cocoa bean used in Feastables chocolate comes from farms that meet strict social, environmental, and economic standards. Second, we pay every farmer a living income reference price. And third, Feastables works with farms that actively stop child labor. So the next time you're eating Feastables, give yourself a pat on the back."
+nick.digiovanni,7.526968665669979e+18,audio_analysis_transcript,flash,"Let's make Feastables Peanut Butter Cups from scratch. Chocolate comes in many different shapes and sizes. But the truth behind it isn't always so sweet. Today, there are over 1.5 million kids in West Africa that are stuck working on cacao farms. But Feastables is changing that by doing three things that no other big chocolate companies are doing. First, 100% of the cocoa is fair trade certified, meaning that every single cocoa bean used in Feastables chocolate comes from farms that meet strict social, environmental, and economic standards. Second, we pay every farmer a living income reference price. And third, Feastables works with farms that actively stop child labor. So the next time you're eating Feastables, give yourself a pat on the back."
+nick.digiovanni,7.526968665669979e+18,audio_analysis_transcript,flash-lite,"Let's make Feastables peanut butter cups from scratch. Chocolate comes in many different shapes and sizes, but the truth behind it is so sweet. There are over 1.5 million kids in West Africa that are stuck working on their farms. But Feastables is changing that by doing 3 things that no other big chocolate companies are doing. First, 100% of the cocoa is Fairtrade certified, meaning every single cocoa bean used in Feastables chocolate comes from farms that meet strict social, environmental, and economic standards. Second, we pay every farmer a living income reference price. And third, Feastables works with farms that actively stop child labor. So the next time you're eating Feastables, give yourself the back pat."
+nick.digiovanni,7.526968665669979e+18,audio_analysis_pause_usage,pro,minimal
+nick.digiovanni,7.526968665669979e+18,audio_analysis_pause_usage,flash,minimal
+nick.digiovanni,7.526968665669979e+18,audio_analysis_pause_usage,flash-lite,strategic
+nick.digiovanni,7.526968665669979e+18,audio_analysis_speech_pacing,pro,fast
+nick.digiovanni,7.526968665669979e+18,audio_analysis_speech_pacing,flash,fast
+nick.digiovanni,7.526968665669979e+18,audio_analysis_speech_pacing,flash-lite,medium
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_loudness,pro,medium
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_loudness,flash,medium
+nick.digiovanni,7.526968665669979e+18,audio_analysis_audio_loudness,flash-lite,medium
+nick.digiovanni,7.526968665669979e+18,audio_analysis_music_presence,pro,original_music
+nick.digiovanni,7.526968665669979e+18,audio_analysis_music_presence,flash,original_music
+nick.digiovanni,7.526968665669979e+18,audio_analysis_music_presence,flash-lite,no_music
+nick.digiovanni,7.526968665669979e+18,visual_analysis_color_scheme,pro,warm
+nick.digiovanni,7.526968665669979e+18,visual_analysis_color_scheme,flash,neutral
+nick.digiovanni,7.526968665669979e+18,visual_analysis_color_scheme,flash-lite,neutral
+nick.digiovanni,7.526968665669979e+18,visual_analysis_face_presence,pro,multiple_faces
+nick.digiovanni,7.526968665669979e+18,visual_analysis_face_presence,flash,multiple_faces
+nick.digiovanni,7.526968665669979e+18,visual_analysis_face_presence,flash-lite,full_face
+nick.digiovanni,7.526968665669979e+18,visual_analysis_visual_pacing,pro,fast
+nick.digiovanni,7.526968665669979e+18,visual_analysis_visual_pacing,flash,fast
+nick.digiovanni,7.526968665669979e+18,visual_analysis_visual_pacing,flash-lite,varied
+nick.digiovanni,7.526968665669979e+18,visual_analysis_background_type,pro,dynamic
+nick.digiovanni,7.526968665669979e+18,visual_analysis_background_type,flash,dynamic
+nick.digiovanni,7.526968665669979e+18,visual_analysis_background_type,flash-lite,room
+nick.digiovanni,7.526968665669979e+18,visual_analysis_camera_movement,pro,quick_cuts
+nick.digiovanni,7.526968665669979e+18,visual_analysis_camera_movement,flash,static
+nick.digiovanni,7.526968665669979e+18,visual_analysis_camera_movement,flash-lite,static
+nick.digiovanni,7.526968665669979e+18,visual_analysis_lighting_quality,pro,bright
+nick.digiovanni,7.526968665669979e+18,visual_analysis_lighting_quality,flash,bright
+nick.digiovanni,7.526968665669979e+18,visual_analysis_lighting_quality,flash-lite,natural
+nick.digiovanni,7.526968665669979e+18,visual_analysis_duration_category,pro,medium
+nick.digiovanni,7.526968665669979e+18,visual_analysis_duration_category,flash,short
+nick.digiovanni,7.526968665669979e+18,visual_analysis_duration_category,flash-lite,short
+nick.digiovanni,7.526968665669979e+18,pattern_insights_risk_factors,pro,"Reputational risk from ethical claims, Oversimplification of a complex issue"
+nick.digiovanni,7.526968665669979e+18,pattern_insights_risk_factors,flash,"sensitive_topic_child_labor, potential_for_skepticism_about_claims"
+nick.digiovanni,7.526968665669979e+18,pattern_insights_risk_factors,flash-lite,potential for greenwashing accusations if not genuinely practiced
+nick.digiovanni,7.526968665669979e+18,pattern_insights_winning_elements,pro,"Celebrity endorsement, Problem-solution framework, Ethical consumerism appeal"
+nick.digiovanni,7.526968665669979e+18,pattern_insights_winning_elements,flash,"educational_value, ethical_storytelling, behind_the_scenes_process, strong_brand_message, clear_solution_presentation"
+nick.digiovanni,7.526968665669979e+18,pattern_insights_winning_elements,flash-lite,"transparent sourcing, ethical production, educational content, direct address to viewer"
+nick.digiovanni,7.526968665669979e+18,pattern_insights_replication_difficulty,pro,hard
+nick.digiovanni,7.526968665669979e+18,pattern_insights_replication_difficulty,flash,medium
+nick.digiovanni,7.526968665669979e+18,pattern_insights_replication_difficulty,flash-lite,medium
+nick.digiovanni,7.526968665669979e+18,content_structure_ending,pro,summary
+nick.digiovanni,7.526968665669979e+18,content_structure_ending,flash,summary
+nick.digiovanni,7.526968665669979e+18,content_structure_ending,flash-lite,summary
+nick.digiovanni,7.526968665669979e+18,content_structure_middle_content,pro,list_format
+nick.digiovanni,7.526968665669979e+18,content_structure_middle_content,flash,story_arc
+nick.digiovanni,7.526968665669979e+18,content_structure_middle_content,flash-lite,tutorial
+nick.digiovanni,7.526968665669979e+18,content_structure_narrative_flow,pro,linear
+nick.digiovanni,7.526968665669979e+18,content_structure_narrative_flow,flash,linear
+nick.digiovanni,7.526968665669979e+18,content_structure_narrative_flow,flash-lite,linear
+nick.digiovanni,7.526968665669979e+18,content_structure_opening_seconds,pro,immediate_hook
+nick.digiovanni,7.526968665669979e+18,content_structure_opening_seconds,flash,immediate_hook
+nick.digiovanni,7.526968665669979e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_performance_tier,pro,viral
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_performance_tier,flash,medium
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_performance_tier,flash-lite,high
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_comment_sentiment,pro,positive
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_comment_sentiment,flash,neutral
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_comment_sentiment,flash-lite,positive
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_shareability_factors,pro,"Celebrity influencer, Ethical/Social cause messaging, Educational content"
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_shareability_factors,flash,"educational_content, brand_values, behind_the_scenes, inspirational_message"
+nick.digiovanni,7.526968665669979e+18,engagement_pattern_shareability_factors,flash-lite,"informative, ethical sourcing, brand mission"
+nick.digiovanni,7.522928643715141e+18,text_analysis_hook_type,pro,statement
+nick.digiovanni,7.522928643715141e+18,text_analysis_hook_type,flash,statement
+nick.digiovanni,7.522928643715141e+18,text_analysis_hook_type,flash-lite,statement
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_size,pro,large
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_size,flash,large
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_size,flash-lite,large
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_amount,pro,moderate
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_amount,flash,heavy
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_amount,flash-lite,moderate
+nick.digiovanni,7.522928643715141e+18,text_analysis_caption_strategy,pro,storytelling
+nick.digiovanni,7.522928643715141e+18,text_analysis_caption_strategy,flash,storytelling
+nick.digiovanni,7.522928643715141e+18,text_analysis_caption_strategy,flash-lite,storytelling
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_positioning,pro,multiple
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_positioning,flash,bottom
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_positioning,flash-lite,bottom
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_color_contrast,pro,high
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_color_contrast,flash,high
+nick.digiovanni,7.522928643715141e+18,text_analysis_text_color_contrast,flash-lite,high
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_tone,pro,energetic
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_tone,flash,energetic
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_tone,flash-lite,energetic
+nick.digiovanni,7.522928643715141e+18,audio_analysis_transcript,pro,"Seasoning. I'm in the seasoning aisle at Walmart and the next person to buy Osmo gets a free hibachi party. Here we go. Ahhh! She's looking right at it! What about this guy? I think he's thinking about it. He got it! We gotta follow him. I'm so nervous right now. Excuse me. Did you just buy Osmo? Yes, I did! Do you happen to like hibachi? [Hibachi chef yells 'Hibachi!'] Oh! Hey! Onion volcano! Okay, Chef Dwight. That smells so good. Yum yum yum! You give me some dreadlocks. He he he! Ahhh! Go get Osmo at Walmart and you could be next."
+nick.digiovanni,7.522928643715141e+18,audio_analysis_transcript,flash,"the seasoning aisle at Walmart and the next person to buy Osmo gets a free hibachi party. Here we go. Ahhh! Oh, she's looking right at it. What about this guy? I think he's thinking about it. Oh, he got it. We gotta. We gotta follow him. I'm so nervous right now. Excuse me. Did you just buy Osmo? I did. Do you happen to like hibachi? Oh! Yeah! Hey! Onion volcano! Okay, Chef Dwight. That smells so good. Yum! Yum! Yum! You made some dreadlocks. He, he! Ahhh! Go get Osmo at Walmart and you could be next. Get your"
+nick.digiovanni,7.522928643715141e+18,audio_analysis_transcript,flash-lite,"Seasoning aisle at Walmart. And the next person to buy Osmo gets a free hibachi. Oh we go! Hibachi! Looking at it! What about this guy? I think he's thinking about it. He got it! Oh we gotta follow. Excuse me! Did you just buy Osmo? I did! You have to like, Oh my gosh! That smells so good! Yum yum yum! Dreadlocks! He! He! Ahhh! Get Osmo and you get your next! You could be next!"
+nick.digiovanni,7.522928643715141e+18,audio_analysis_pause_usage,pro,minimal
+nick.digiovanni,7.522928643715141e+18,audio_analysis_pause_usage,flash,minimal
+nick.digiovanni,7.522928643715141e+18,audio_analysis_pause_usage,flash-lite,strategic
+nick.digiovanni,7.522928643715141e+18,audio_analysis_speech_pacing,pro,fast
+nick.digiovanni,7.522928643715141e+18,audio_analysis_speech_pacing,flash,varied
+nick.digiovanni,7.522928643715141e+18,audio_analysis_speech_pacing,flash-lite,varied
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_loudness,pro,loud
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_loudness,flash,medium
+nick.digiovanni,7.522928643715141e+18,audio_analysis_audio_loudness,flash-lite,medium
+nick.digiovanni,7.522928643715141e+18,audio_analysis_music_presence,pro,original_music
+nick.digiovanni,7.522928643715141e+18,audio_analysis_music_presence,flash,original_music
+nick.digiovanni,7.522928643715141e+18,audio_analysis_music_presence,flash-lite,no_music
+nick.digiovanni,7.522928643715141e+18,visual_analysis_color_scheme,pro,high_contrast
+nick.digiovanni,7.522928643715141e+18,visual_analysis_color_scheme,flash,high_contrast
+nick.digiovanni,7.522928643715141e+18,visual_analysis_color_scheme,flash-lite,neutral
+nick.digiovanni,7.522928643715141e+18,visual_analysis_face_presence,pro,multiple_faces
+nick.digiovanni,7.522928643715141e+18,visual_analysis_face_presence,flash,full_face
+nick.digiovanni,7.522928643715141e+18,visual_analysis_face_presence,flash-lite,full_face
+nick.digiovanni,7.522928643715141e+18,visual_analysis_visual_pacing,pro,fast
+nick.digiovanni,7.522928643715141e+18,visual_analysis_visual_pacing,flash,fast
+nick.digiovanni,7.522928643715141e+18,visual_analysis_visual_pacing,flash-lite,fast
+nick.digiovanni,7.522928643715141e+18,visual_analysis_background_type,pro,dynamic
+nick.digiovanni,7.522928643715141e+18,visual_analysis_background_type,flash,dynamic
+nick.digiovanni,7.522928643715141e+18,visual_analysis_background_type,flash-lite,room
+nick.digiovanni,7.522928643715141e+18,visual_analysis_camera_movement,pro,quick_cuts
+nick.digiovanni,7.522928643715141e+18,visual_analysis_camera_movement,flash,quick_cuts
+nick.digiovanni,7.522928643715141e+18,visual_analysis_camera_movement,flash-lite,quick_cuts
+nick.digiovanni,7.522928643715141e+18,visual_analysis_lighting_quality,pro,bright
+nick.digiovanni,7.522928643715141e+18,visual_analysis_lighting_quality,flash,natural
+nick.digiovanni,7.522928643715141e+18,visual_analysis_lighting_quality,flash-lite,natural
+nick.digiovanni,7.522928643715141e+18,visual_analysis_duration_category,pro,medium
+nick.digiovanni,7.522928643715141e+18,visual_analysis_duration_category,flash,short
+nick.digiovanni,7.522928643715141e+18,visual_analysis_duration_category,flash-lite,short
+nick.digiovanni,7.522928643715141e+18,pattern_insights_risk_factors,pro,"No one buys the product, Participant declines the offer, Permission issues with filming in a store, Interaction could be perceived as awkward"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_risk_factors,flash,"logistical_complexity, reliance_on_positive_reaction, potential_for_awkward_encounter"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_risk_factors,flash-lite,"product_availability, participant_reaction_variance"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_winning_elements,pro,"Surprise giveaway format, Authentic 'man on the street' interaction, Suspenseful editing style, Wholesome reaction from the winner, High-energy and visually appealing reward"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_winning_elements,flash,"surprise_element, generosity_shown, relatable_setting, engaging_chef_performance, clear_call_to_action"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_winning_elements,flash-lite,"engaging_host, clear_call_to_action, element_of_surprise, humorous_interactions, product_demonstration, satisfying_payoff"
+nick.digiovanni,7.522928643715141e+18,pattern_insights_replication_difficulty,pro,hard
+nick.digiovanni,7.522928643715141e+18,pattern_insights_replication_difficulty,flash,medium
+nick.digiovanni,7.522928643715141e+18,pattern_insights_replication_difficulty,flash-lite,medium
+nick.digiovanni,7.522928643715141e+18,content_structure_ending,pro,cta
+nick.digiovanni,7.522928643715141e+18,content_structure_ending,flash,cta
+nick.digiovanni,7.522928643715141e+18,content_structure_ending,flash-lite,cta
+nick.digiovanni,7.522928643715141e+18,content_structure_middle_content,pro,story_arc
+nick.digiovanni,7.522928643715141e+18,content_structure_middle_content,flash,story_arc
+nick.digiovanni,7.522928643715141e+18,content_structure_middle_content,flash-lite,tutorial
+nick.digiovanni,7.522928643715141e+18,content_structure_narrative_flow,pro,linear
+nick.digiovanni,7.522928643715141e+18,content_structure_narrative_flow,flash,linear
+nick.digiovanni,7.522928643715141e+18,content_structure_narrative_flow,flash-lite,linear
+nick.digiovanni,7.522928643715141e+18,content_structure_opening_seconds,pro,immediate_hook
+nick.digiovanni,7.522928643715141e+18,content_structure_opening_seconds,flash,immediate_hook
+nick.digiovanni,7.522928643715141e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_performance_tier,pro,high
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_performance_tier,flash,viral
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_performance_tier,flash-lite,viral
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_comment_sentiment,pro,positive
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_comment_sentiment,flash,positive
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_comment_sentiment,flash-lite,positive
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_shareability_factors,pro,"surprise_and_delight, wholesome_content, random_act_of_kindness, entertaining_reward"
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_shareability_factors,flash,"emotional_appeal, novelty, entertainment, relatability"
+nick.digiovanni,7.522928643715141e+18,engagement_pattern_shareability_factors,flash-lite,"humor, product_giveaway, unique_challenge, surprising_outcome"
+nick.digiovanni,7.525883501246303e+18,text_analysis_hook_type,pro,statement
+nick.digiovanni,7.525883501246303e+18,text_analysis_hook_type,flash,statement
+nick.digiovanni,7.525883501246303e+18,text_analysis_hook_type,flash-lite,statement
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_size,pro,large
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_size,flash,large
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_size,flash-lite,medium
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_amount,pro,heavy
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_amount,flash,moderate
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_amount,flash-lite,moderate
+nick.digiovanni,7.525883501246303e+18,text_analysis_caption_strategy,pro,storytelling
+nick.digiovanni,7.525883501246303e+18,text_analysis_caption_strategy,flash,storytelling
+nick.digiovanni,7.525883501246303e+18,text_analysis_caption_strategy,flash-lite,storytelling
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_positioning,pro,center
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_positioning,flash,bottom
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_positioning,flash-lite,bottom
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_color_contrast,pro,high
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_color_contrast,flash,high
+nick.digiovanni,7.525883501246303e+18,text_analysis_text_color_contrast,flash-lite,high
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_tone,pro,energetic
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_tone,flash,conversational
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_tone,flash-lite,energetic
+nick.digiovanni,7.525883501246303e+18,audio_analysis_transcript,pro,"This is my friend Ryan. He's really scared of vegetables, and even though he has a tattoo reminding himself to eat them, I still don't think he's ever tried one. But today, I'm going to change that. My plan is simple. I'll head to the grocery store to buy every vegetable I can possibly find. And after giving them a quick rinse, I'll blend them all up into one. Because Ryan's favorite food is hamburgers, I'll shape this into a patty, and while it's cooking, I'll sprinkle on my secret ingredient. Some Osmo vegetable seasoning that'll make literally any vegetable taste delicious. And if Ryan doesn't like this, he'll never love veggies. Oh, thank you. *chomp* This might be one of the best burgers I've ever had. It's good. And it's made from vegetables! *coughs*"
+nick.digiovanni,7.525883501246303e+18,audio_analysis_transcript,flash,"This is my friend Ryan. He's really scared of vegetables. And even though he has a tattoo reminding himself to eat them, I still don't think he's ever tried one. But today, I'm gonna change that. My plan is simple. I'll head to the grocery store to buy every vegetable I can possibly find. And after giving them a quick rinse, I'll blend them all up into one. Because Ryan's favorite food is hamburgers, I'll shape this into a patty. And while it's cooking, I'll sprinkle on my secret ingredient, some Osmo vegetable seasoning that'll make literally any vegetable taste delicious. And if Ryan doesn't like this, he'll never love veggies. Oh! Thank you. might be one of the best burgers I've ever had. It's good! And it's made from vegetables! *coughs*"
+nick.digiovanni,7.525883501246303e+18,audio_analysis_transcript,flash-lite,"Is my friend Ryan? He's really scared of vegetables and even though he has a tattoo reminding himself to eat them, I still don't think he's ever tried them. But today, I'm gonna change that. My plan is simple. I'll head to the grocery store to buy every vegetable I can possibly find. And after giving them a quick rinse, I'll blend them all up into one. Because Ryan's favorite food is hamburgers, I'll shape this into a patty. And while it's cooking, I'll sprinkle on my secret ingredient: some Osmo vegetable seasoning that'll make literally any vegetable taste delicious. And if Ryan likes this, he'll never love veggies. Oh, thank you! Chomp! Burgers. It's good! It's made from vegetables! Coughs."
+nick.digiovanni,7.525883501246303e+18,audio_analysis_pause_usage,pro,minimal
+nick.digiovanni,7.525883501246303e+18,audio_analysis_pause_usage,flash,strategic
+nick.digiovanni,7.525883501246303e+18,audio_analysis_pause_usage,flash-lite,minimal
+nick.digiovanni,7.525883501246303e+18,audio_analysis_speech_pacing,pro,fast
+nick.digiovanni,7.525883501246303e+18,audio_analysis_speech_pacing,flash,medium
+nick.digiovanni,7.525883501246303e+18,audio_analysis_speech_pacing,flash-lite,medium
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_loudness,pro,medium
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_loudness,flash,medium
+nick.digiovanni,7.525883501246303e+18,audio_analysis_audio_loudness,flash-lite,medium
+nick.digiovanni,7.525883501246303e+18,audio_analysis_music_presence,pro,original_music
+nick.digiovanni,7.525883501246303e+18,audio_analysis_music_presence,flash,original_music
+nick.digiovanni,7.525883501246303e+18,audio_analysis_music_presence,flash-lite,original_music
+nick.digiovanni,7.525883501246303e+18,visual_analysis_color_scheme,pro,warm
+nick.digiovanni,7.525883501246303e+18,visual_analysis_color_scheme,flash,neutral
+nick.digiovanni,7.525883501246303e+18,visual_analysis_color_scheme,flash-lite,high_contrast
+nick.digiovanni,7.525883501246303e+18,visual_analysis_face_presence,pro,multiple_faces
+nick.digiovanni,7.525883501246303e+18,visual_analysis_face_presence,flash,full_face
+nick.digiovanni,7.525883501246303e+18,visual_analysis_face_presence,flash-lite,full_face
+nick.digiovanni,7.525883501246303e+18,visual_analysis_visual_pacing,pro,fast
+nick.digiovanni,7.525883501246303e+18,visual_analysis_visual_pacing,flash,varied
+nick.digiovanni,7.525883501246303e+18,visual_analysis_visual_pacing,flash-lite,fast
+nick.digiovanni,7.525883501246303e+18,visual_analysis_background_type,pro,dynamic
+nick.digiovanni,7.525883501246303e+18,visual_analysis_background_type,flash,plain
+nick.digiovanni,7.525883501246303e+18,visual_analysis_background_type,flash-lite,outdoor
+nick.digiovanni,7.525883501246303e+18,visual_analysis_camera_movement,pro,quick_cuts
+nick.digiovanni,7.525883501246303e+18,visual_analysis_camera_movement,flash,quick_cuts
+nick.digiovanni,7.525883501246303e+18,visual_analysis_camera_movement,flash-lite,quick_cuts
+nick.digiovanni,7.525883501246303e+18,visual_analysis_lighting_quality,pro,bright
+nick.digiovanni,7.525883501246303e+18,visual_analysis_lighting_quality,flash,bright
+nick.digiovanni,7.525883501246303e+18,visual_analysis_lighting_quality,flash-lite,bright
+nick.digiovanni,7.525883501246303e+18,visual_analysis_duration_category,pro,medium
+nick.digiovanni,7.525883501246303e+18,visual_analysis_duration_category,flash,short
+nick.digiovanni,7.525883501246303e+18,visual_analysis_duration_category,flash-lite,medium
+nick.digiovanni,7.525883501246303e+18,pattern_insights_risk_factors,pro,Potential for inauthentic brand integration
+nick.digiovanni,7.525883501246303e+18,pattern_insights_risk_factors,flash,potential_discomfort_for_subject
+nick.digiovanni,7.525883501246303e+18,pattern_insights_risk_factors,flash-lite,potential for food waste
+nick.digiovanni,7.525883501246303e+18,pattern_insights_winning_elements,pro,"Comedic premise, Influencer collaboration, Fast-paced storytelling, Seamless product integration"
+nick.digiovanni,7.525883501246303e+18,pattern_insights_winning_elements,flash,"humor, relatability, clear_storytelling, satisfying_reveal, product_placement"
+nick.digiovanni,7.525883501246303e+18,pattern_insights_winning_elements,flash-lite,"humorous premise, satisfying cooking process, surprising taste test result"
+nick.digiovanni,7.525883501246303e+18,pattern_insights_replication_difficulty,pro,medium
+nick.digiovanni,7.525883501246303e+18,pattern_insights_replication_difficulty,flash,medium
+nick.digiovanni,7.525883501246303e+18,pattern_insights_replication_difficulty,flash-lite,medium
+nick.digiovanni,7.525883501246303e+18,content_structure_ending,pro,abrupt
+nick.digiovanni,7.525883501246303e+18,content_structure_ending,flash,abrupt
+nick.digiovanni,7.525883501246303e+18,content_structure_ending,flash-lite,cta
+nick.digiovanni,7.525883501246303e+18,content_structure_middle_content,pro,tutorial
+nick.digiovanni,7.525883501246303e+18,content_structure_middle_content,flash,story_arc
+nick.digiovanni,7.525883501246303e+18,content_structure_middle_content,flash-lite,tutorial
+nick.digiovanni,7.525883501246303e+18,content_structure_narrative_flow,pro,linear
+nick.digiovanni,7.525883501246303e+18,content_structure_narrative_flow,flash,linear
+nick.digiovanni,7.525883501246303e+18,content_structure_narrative_flow,flash-lite,linear
+nick.digiovanni,7.525883501246303e+18,content_structure_opening_seconds,pro,immediate_hook
+nick.digiovanni,7.525883501246303e+18,content_structure_opening_seconds,flash,immediate_hook
+nick.digiovanni,7.525883501246303e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_performance_tier,pro,high
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_performance_tier,flash,medium
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_performance_tier,flash-lite,high
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_comment_sentiment,pro,positive
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_comment_sentiment,flash,mixed
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_comment_sentiment,flash-lite,positive
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_shareability_factors,pro,"Comedic prank, Creator collaboration, Surprise reveal"
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_shareability_factors,flash,"humor, surprise_element, relatable_content, food_challenge"
+nick.digiovanni,7.525883501246303e+18,engagement_pattern_shareability_factors,flash-lite,"humor, challenge, recipe"
+nick.digiovanni,7.532533927974653e+18,text_analysis_hook_type,pro,statement
+nick.digiovanni,7.532533927974653e+18,text_analysis_hook_type,flash,statement
+nick.digiovanni,7.532533927974653e+18,text_analysis_hook_type,flash-lite,statement
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_size,pro,large
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_size,flash,large
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_size,flash-lite,medium
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_amount,pro,moderate
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_amount,flash,heavy
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_amount,flash-lite,moderate
+nick.digiovanni,7.532533927974653e+18,text_analysis_caption_strategy,pro,minimal
+nick.digiovanni,7.532533927974653e+18,text_analysis_caption_strategy,flash,storytelling
+nick.digiovanni,7.532533927974653e+18,text_analysis_caption_strategy,flash-lite,storytelling
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_positioning,pro,center
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_positioning,flash,bottom
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_positioning,flash-lite,bottom
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_color_contrast,pro,high
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_color_contrast,flash,high
+nick.digiovanni,7.532533927974653e+18,text_analysis_text_color_contrast,flash-lite,high
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_tone,pro,energetic
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_tone,flash,conversational
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_tone,flash-lite,energetic
+nick.digiovanni,7.532533927974653e+18,audio_analysis_transcript,pro,"This is a fried sticky rice ball from Vietnam, and it's one of the coolest street foods I've ever seen. It's made by adding some soft sticky rice into hot oil and then breaking the sticky rice up into a bunch of small pieces where it's then mixed around for several minutes. Eventually, it's shaped back together into a ball and pressed to make sure everything's holding together. And then all of a sudden, almost like magic, it begins to bubble and then puffs all the way up into a perfect ball. It's transferred onto a plate where they carefully press it down and cut it using a pair of scissors into a bunch of small tortilla chip-sized pieces. Mmm, it tastes like crispy mochi."
+nick.digiovanni,7.532533927974653e+18,audio_analysis_transcript,flash,"This is a fried sticky rice ball from Vietnam, and it's one of the coolest street foods I've ever seen. It's made by adding some soft sticky rice into hot oil, and then breaking the sticky rice up into a bunch of small pieces, where it's then mixed around for several minutes. Eventually, it's shaped back together into a ball and pressed to make sure everything's holding together. And then all of a sudden, almost like magic, it begins to bubble and then puffs all the way up into a perfect ball. It's transferred onto a plate where they carefully press it down and cut it using a pair of scissors into a bunch of small tortilla chip-sized pieces. Mmm, it tastes like crispy mochi."
+nick.digiovanni,7.532533927974653e+18,audio_analysis_transcript,flash-lite,"This is a fried sticky rice ball from Vietnam. It's one of the coolest street foods I've ever seen. It's made by adding soft sticky rice into hot oil. and then breaking the sticky rice up into a bunch of small pieces where it's then mixed around for several minutes. Eventually, it's shaped back into a ball to make sure everything's holding together. And then all of a sudden, almost like magic, to bubble and then puffs all the way up into a perfect ball. It's transferred onto a plate where they carefully press it down and cut it using a pair of scissors into a bunch of tortilla chip sized pieces. Mmm, it tastes like crispy mochi."
+nick.digiovanni,7.532533927974653e+18,audio_analysis_pause_usage,pro,minimal
+nick.digiovanni,7.532533927974653e+18,audio_analysis_pause_usage,flash,minimal
+nick.digiovanni,7.532533927974653e+18,audio_analysis_pause_usage,flash-lite,minimal
+nick.digiovanni,7.532533927974653e+18,audio_analysis_speech_pacing,pro,fast
+nick.digiovanni,7.532533927974653e+18,audio_analysis_speech_pacing,flash,medium
+nick.digiovanni,7.532533927974653e+18,audio_analysis_speech_pacing,flash-lite,fast
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_loudness,pro,medium
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_loudness,flash,medium
+nick.digiovanni,7.532533927974653e+18,audio_analysis_audio_loudness,flash-lite,medium
+nick.digiovanni,7.532533927974653e+18,audio_analysis_music_presence,pro,original_music
+nick.digiovanni,7.532533927974653e+18,audio_analysis_music_presence,flash,voiceover_only
+nick.digiovanni,7.532533927974653e+18,audio_analysis_music_presence,flash-lite,voiceover_only
+nick.digiovanni,7.532533927974653e+18,visual_analysis_color_scheme,pro,warm
+nick.digiovanni,7.532533927974653e+18,visual_analysis_color_scheme,flash,warm
+nick.digiovanni,7.532533927974653e+18,visual_analysis_color_scheme,flash-lite,warm
+nick.digiovanni,7.532533927974653e+18,visual_analysis_face_presence,pro,full_face
+nick.digiovanni,7.532533927974653e+18,visual_analysis_face_presence,flash,full_face
+nick.digiovanni,7.532533927974653e+18,visual_analysis_face_presence,flash-lite,full_face
+nick.digiovanni,7.532533927974653e+18,visual_analysis_visual_pacing,pro,fast
+nick.digiovanni,7.532533927974653e+18,visual_analysis_visual_pacing,flash,fast
+nick.digiovanni,7.532533927974653e+18,visual_analysis_visual_pacing,flash-lite,varied
+nick.digiovanni,7.532533927974653e+18,visual_analysis_background_type,pro,outdoor
+nick.digiovanni,7.532533927974653e+18,visual_analysis_background_type,flash,outdoor
+nick.digiovanni,7.532533927974653e+18,visual_analysis_background_type,flash-lite,outdoor
+nick.digiovanni,7.532533927974653e+18,visual_analysis_camera_movement,pro,quick_cuts
+nick.digiovanni,7.532533927974653e+18,visual_analysis_camera_movement,flash,quick_cuts
+nick.digiovanni,7.532533927974653e+18,visual_analysis_camera_movement,flash-lite,static
+nick.digiovanni,7.532533927974653e+18,visual_analysis_lighting_quality,pro,natural
+nick.digiovanni,7.532533927974653e+18,visual_analysis_lighting_quality,flash,bright
+nick.digiovanni,7.532533927974653e+18,visual_analysis_lighting_quality,flash-lite,natural
+nick.digiovanni,7.532533927974653e+18,visual_analysis_duration_category,pro,medium
+nick.digiovanni,7.532533927974653e+18,visual_analysis_duration_category,flash,short
+nick.digiovanni,7.532533927974653e+18,visual_analysis_duration_category,flash-lite,short
+nick.digiovanni,7.532533927974653e+18,pattern_insights_risk_factors,pro,none
+nick.digiovanni,7.532533927974653e+18,pattern_insights_risk_factors,flash,short attention span
+nick.digiovanni,7.532533927974653e+18,pattern_insights_risk_factors,flash-lite,hot oil handling
+nick.digiovanni,7.532533927974653e+18,pattern_insights_winning_elements,pro,"Unique food discovery, Process-driven storytelling, 'Magic' transformation effect, Fast-paced editing"
+nick.digiovanni,7.532533927974653e+18,pattern_insights_winning_elements,flash,"unique food item, clear explanation, satisfying visual transformation, personable host, street food authenticity"
+nick.digiovanni,7.532533927974653e+18,pattern_insights_winning_elements,flash-lite,"unique texture, visual transformation, satisfying crunch"
+nick.digiovanni,7.532533927974653e+18,pattern_insights_replication_difficulty,pro,hard
+nick.digiovanni,7.532533927974653e+18,pattern_insights_replication_difficulty,flash,easy
+nick.digiovanni,7.532533927974653e+18,pattern_insights_replication_difficulty,flash-lite,medium
+nick.digiovanni,7.532533927974653e+18,content_structure_ending,pro,summary
+nick.digiovanni,7.532533927974653e+18,content_structure_ending,flash,summary
+nick.digiovanni,7.532533927974653e+18,content_structure_ending,flash-lite,summary
+nick.digiovanni,7.532533927974653e+18,content_structure_middle_content,pro,tutorial
+nick.digiovanni,7.532533927974653e+18,content_structure_middle_content,flash,tutorial
+nick.digiovanni,7.532533927974653e+18,content_structure_middle_content,flash-lite,tutorial
+nick.digiovanni,7.532533927974653e+18,content_structure_narrative_flow,pro,linear
+nick.digiovanni,7.532533927974653e+18,content_structure_narrative_flow,flash,linear
+nick.digiovanni,7.532533927974653e+18,content_structure_narrative_flow,flash-lite,linear
+nick.digiovanni,7.532533927974653e+18,content_structure_opening_seconds,pro,immediate_hook
+nick.digiovanni,7.532533927974653e+18,content_structure_opening_seconds,flash,immediate_hook
+nick.digiovanni,7.532533927974653e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_performance_tier,pro,high
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_performance_tier,flash,high
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_performance_tier,flash-lite,viral
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_comment_sentiment,pro,positive
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_comment_sentiment,flash,positive
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_comment_sentiment,flash-lite,positive
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_shareability_factors,pro,"unique food item, satisfying visuals, cultural discovery"
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_shareability_factors,flash,"unique food, educational, satisfying process, food discovery"
+nick.digiovanni,7.532533927974653e+18,engagement_pattern_shareability_factors,flash-lite,"unique food, satisfying process, cultural discovery"
+nick.digiovanni,7.531051678167043e+18,text_analysis_hook_type,pro,statement
+nick.digiovanni,7.531051678167043e+18,text_analysis_hook_type,flash,statement
+nick.digiovanni,7.531051678167043e+18,text_analysis_hook_type,flash-lite,statistic
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_size,pro,large
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_size,flash,large
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_size,flash-lite,medium
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_amount,pro,minimal
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_amount,flash,moderate
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_amount,flash-lite,minimal
+nick.digiovanni,7.531051678167043e+18,text_analysis_caption_strategy,pro,minimal
+nick.digiovanni,7.531051678167043e+18,text_analysis_caption_strategy,flash,storytelling
+nick.digiovanni,7.531051678167043e+18,text_analysis_caption_strategy,flash-lite,hook_only
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_positioning,pro,center
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_positioning,flash,center
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_positioning,flash-lite,center
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_color_contrast,pro,high
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_color_contrast,flash,high
+nick.digiovanni,7.531051678167043e+18,text_analysis_text_color_contrast,flash-lite,high
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_tone,pro,energetic
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_tone,flash,energetic
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_tone,flash-lite,energetic
+nick.digiovanni,7.531051678167043e+18,audio_analysis_transcript,pro,"One day cutting vegetables. This is perfection. One month cutting vegetables. There's room for improvement, I'll give you that. One year cutting vegetables. I don't eat them but I do slice them. 10 years cutting vegetables. Not bad."
+nick.digiovanni,7.531051678167043e+18,audio_analysis_transcript,flash,1 day cutting vegetables. Oh. This is perfection. 1 month cutting vegetables. There's room for improvement. I'll give you that. 1 year cutting vegetables. I don't eat them but I do slice them. 10 years cutting vegetables. Not bad.
+nick.digiovanni,7.531051678167043e+18,audio_analysis_transcript,flash-lite,1 day cutting vegetables. This is 1 month cutting vegetables. There's room for improvement. I'll give you that. I don't eat them but I do slice them. 1 year cutting vegetables. Not bad.
+nick.digiovanni,7.531051678167043e+18,audio_analysis_pause_usage,pro,minimal
+nick.digiovanni,7.531051678167043e+18,audio_analysis_pause_usage,flash,minimal
+nick.digiovanni,7.531051678167043e+18,audio_analysis_pause_usage,flash-lite,minimal
+nick.digiovanni,7.531051678167043e+18,audio_analysis_speech_pacing,pro,fast
+nick.digiovanni,7.531051678167043e+18,audio_analysis_speech_pacing,flash,medium
+nick.digiovanni,7.531051678167043e+18,audio_analysis_speech_pacing,flash-lite,fast
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_loudness,pro,medium
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_loudness,flash,medium
+nick.digiovanni,7.531051678167043e+18,audio_analysis_audio_loudness,flash-lite,loud
+nick.digiovanni,7.531051678167043e+18,audio_analysis_music_presence,pro,trending_sound
+nick.digiovanni,7.531051678167043e+18,audio_analysis_music_presence,flash,original_music
+nick.digiovanni,7.531051678167043e+18,audio_analysis_music_presence,flash-lite,no_music
+nick.digiovanni,7.531051678167043e+18,visual_analysis_color_scheme,pro,neutral
+nick.digiovanni,7.531051678167043e+18,visual_analysis_color_scheme,flash,neutral
+nick.digiovanni,7.531051678167043e+18,visual_analysis_color_scheme,flash-lite,neutral
+nick.digiovanni,7.531051678167043e+18,visual_analysis_face_presence,pro,full_face
+nick.digiovanni,7.531051678167043e+18,visual_analysis_face_presence,flash,full_face
+nick.digiovanni,7.531051678167043e+18,visual_analysis_face_presence,flash-lite,full_face
+nick.digiovanni,7.531051678167043e+18,visual_analysis_visual_pacing,pro,fast
+nick.digiovanni,7.531051678167043e+18,visual_analysis_visual_pacing,flash,fast
+nick.digiovanni,7.531051678167043e+18,visual_analysis_visual_pacing,flash-lite,varied
+nick.digiovanni,7.531051678167043e+18,visual_analysis_background_type,pro,room
+nick.digiovanni,7.531051678167043e+18,visual_analysis_background_type,flash,room
+nick.digiovanni,7.531051678167043e+18,visual_analysis_background_type,flash-lite,plain
+nick.digiovanni,7.531051678167043e+18,visual_analysis_camera_movement,pro,quick_cuts
+nick.digiovanni,7.531051678167043e+18,visual_analysis_camera_movement,flash,static
+nick.digiovanni,7.531051678167043e+18,visual_analysis_camera_movement,flash-lite,static
+nick.digiovanni,7.531051678167043e+18,visual_analysis_lighting_quality,pro,bright
+nick.digiovanni,7.531051678167043e+18,visual_analysis_lighting_quality,flash,bright
+nick.digiovanni,7.531051678167043e+18,visual_analysis_lighting_quality,flash-lite,bright
+nick.digiovanni,7.531051678167043e+18,visual_analysis_duration_category,pro,short
+nick.digiovanni,7.531051678167043e+18,visual_analysis_duration_category,flash,short
+nick.digiovanni,7.531051678167043e+18,visual_analysis_duration_category,flash-lite,short
+nick.digiovanni,7.531051678167043e+18,pattern_insights_risk_factors,pro,"Requires advanced knife skills for authenticity, Safety concerns with knives"
+nick.digiovanni,7.531051678167043e+18,pattern_insights_risk_factors,flash,none
+nick.digiovanni,7.531051678167043e+18,pattern_insights_risk_factors,flash-lite,overused_trend
+nick.digiovanni,7.531051678167043e+18,pattern_insights_winning_elements,pro,"Clear progression/comparison format, Fast-paced editing with quick cuts, Satisfying visuals and sounds of chopping, Escalating skill demonstration"
+nick.digiovanni,7.531051678167043e+18,pattern_insights_winning_elements,flash,"clear progression, satisfying visuals, humor, skill demonstration, short duration"
+nick.digiovanni,7.531051678167043e+18,pattern_insights_winning_elements,flash-lite,"satisfying_visuals, clear_progression, relatable_content"
+nick.digiovanni,7.531051678167043e+18,pattern_insights_replication_difficulty,pro,medium
+nick.digiovanni,7.531051678167043e+18,pattern_insights_replication_difficulty,flash,medium
+nick.digiovanni,7.531051678167043e+18,pattern_insights_replication_difficulty,flash-lite,easy
+nick.digiovanni,7.531051678167043e+18,content_structure_ending,pro,abrupt
+nick.digiovanni,7.531051678167043e+18,content_structure_ending,flash,abrupt
+nick.digiovanni,7.531051678167043e+18,content_structure_ending,flash-lite,summary
+nick.digiovanni,7.531051678167043e+18,content_structure_middle_content,pro,comparison
+nick.digiovanni,7.531051678167043e+18,content_structure_middle_content,flash,story_arc
+nick.digiovanni,7.531051678167043e+18,content_structure_middle_content,flash-lite,tutorial
+nick.digiovanni,7.531051678167043e+18,content_structure_narrative_flow,pro,linear
+nick.digiovanni,7.531051678167043e+18,content_structure_narrative_flow,flash,linear
+nick.digiovanni,7.531051678167043e+18,content_structure_narrative_flow,flash-lite,linear
+nick.digiovanni,7.531051678167043e+18,content_structure_opening_seconds,pro,immediate_hook
+nick.digiovanni,7.531051678167043e+18,content_structure_opening_seconds,flash,immediate_hook
+nick.digiovanni,7.531051678167043e+18,content_structure_opening_seconds,flash-lite,immediate_hook
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_performance_tier,pro,high
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_performance_tier,flash,high
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_performance_tier,flash-lite,medium
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_comment_sentiment,pro,positive
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_comment_sentiment,flash,positive
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_comment_sentiment,flash-lite,neutral
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_shareability_factors,pro,"Satisfying visuals/ASMR, Skill progression theme, Humor"
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_shareability_factors,flash,"skill demonstration, satisfying cuts, humor, progression"
+nick.digiovanni,7.531051678167043e+18,engagement_pattern_shareability_factors,flash-lite,"tutorial, satisfying_visuals"
